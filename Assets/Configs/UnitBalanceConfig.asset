@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e0f497dd44032d438e2dbba523122f2, type: 3}
+  m_Name: UnitBalanceConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ArmyClash.Configs.UnitBalanceConfig
+  baseHp: 100
+  baseAtk: 10
+  baseSpeed: 10
+  baseAttackInterval: 1
+  levelStepModifier:
+    hp: 100
+    atk: 50
+    speed: 5
+    attackInterval: -1
+  shapeModifiers:
+  - Shape: 0
+    Modifier:
+      hp: 100
+      atk: 10
+      speed: 0
+      attackInterval: 0
+  - Shape: 1
+    Modifier:
+      hp: 50
+      atk: 20
+      speed: 0
+      attackInterval: 0
+  sizeModifiers:
+  - Size: 1
+    Modifier:
+      hp: 50
+      atk: 0
+      speed: 0
+      attackInterval: 0
+  - Size: 0
+    Modifier:
+      hp: -50
+      atk: 0
+      speed: 0
+      attackInterval: 0
+  colorModifiers:
+  - Color: 0
+    Modifier:
+      hp: 0
+      atk: -15
+      speed: 10
+      attackInterval: 4
+  - Color: 1
+    Modifier:
+      hp: -50
+      atk: 20
+      speed: -5
+      attackInterval: 0
+  - Color: 2
+    Modifier:
+      hp: 200
+      atk: 40
+      speed: -9
+      attackInterval: 0
